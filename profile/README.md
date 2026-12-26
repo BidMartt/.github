@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BidMartt/.github/main/file_000000000ccc8211a579a94ee6702a8b.png" width="168" alt="BIDMART brand mark" />
+<img src="https://raw.githubusercontent.com/BidMartt/.github/main/file_000000000ccc8211a579a94ee6702a8b.png" width="100%" alt="BIDMART full-width brand banner" />
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=205&color=0:080014,35:32106B,70:6D28D9,100:00C2FF&text=BIDMART&fontColor=FFFFFF&fontSize=78&fontAlignY=42&animation=fadeIn&stroke=9B5CFF&strokeWidth=1" width="100%" alt="BIDMART animated hero banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&duration=2600&pause=650&color=B69CFF&center=true&vCenter=true&width=680&lines=ONE+ECOSYSTEM.+MANY+POSSIBILITIES.;MARKETPLACE+%E2%80%A2+AUCTIONS+%E2%80%A2+COMMUNITY;RETAIL+%E2%80%A2+FULFILLMENT+%E2%80%A2+PLATFORM" alt="Animated BIDMART identity" />
 
